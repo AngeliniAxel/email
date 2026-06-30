@@ -1,0 +1,15 @@
+{
+  "name": "titan-os-emails",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Titan OS transactional email templates. MJML source compiled to Rails HTML.erb + static previews.",
+  "scripts": {
+    "build": "node build.js",
+    "watch": "node build.js --watch",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "chokidar": "^3.6.0",
+    "mjml": "^4.15.3"
+  }
+}

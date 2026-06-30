@@ -1,0 +1,37 @@
+<!--
+  Header band: hero photo as background + centered white TITAN OS logo.
+  - background-color #f7414b (Titan Red) is the fallback if the hero image is
+    blocked/unloaded, so the header still reads on-brand with the white logo.
+  - {{HEADER_IMAGE_URL}} / {{LOGO_IMAGE_URL}} are swapped at build time
+    (CDN url for production, local asset for the preview).
+-->
+<mj-section
+  background-color="#f7414b"
+  background-url="{{HEADER_IMAGE_URL}}"
+  background-size="cover"
+  background-position="center center"
+  background-repeat="no-repeat"
+  border-radius="8px"
+  padding="0px"
+  css-class="t-header">
+  <mj-column>
+<!--     <mj-image
+      src="< {{LOGO_IMAGE_URL}} "
+      alt="Titan OS"
+      css-class="t-logo"
+      width="180px"
+      height="32px"
+      align="center"
+      padding="32px 0px" /> -->
+         <mj-text
+      align="center"
+      color="#ffffff"
+      font-size="40px"
+      font-weight="bold"
+      line-height="1"
+      padding="40px 0px"
+      css-class="t-logo-text">
+      <span style="letter-spacing: 8px;">TITAN</span><span style="font-size: 18px; letter-spacing: 2px; vertical-align: top;">OS</span>
+    </mj-text>
+  </mj-column>
+</mj-section>

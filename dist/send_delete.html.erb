@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en" dir="auto" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+  <head>
+    <title><%= t('account_mailer.send_delete.subject') %></title>
+    <!--[if !mso]><!-->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!--<![endif]-->
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style type="text/css">
+      #outlook a { padding:0; }
+      body { margin:0;padding:0;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%; }
+      table, td { border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt; }
+      img { border:0;height:auto;line-height:100%; outline:none;text-decoration:none;-ms-interpolation-mode:bicubic; }
+      p { display:block;margin:13px 0; }
+    </style>
+    <!--[if mso]>
+    <noscript>
+    <xml>
+    <o:OfficeDocumentSettings>
+      <o:AllowPNG/>
+      <o:PixelsPerInch>96</o:PixelsPerInch>
+    </o:OfficeDocumentSettings>
+    </xml>
+    </noscript>
+    <![endif]-->
+    <!--[if lte mso 11]>
+    <style type="text/css">
+      .mj-outlook-group-fix { width:100% !important; }
+    </style>
+    <![endif]-->
+    
+    
+    <style type="text/css">
+      @media only screen and (min-width:480px) {
+        .mj-column-per-100 { width:100% !important; max-width: 100%; }
+      }
+    </style>
+    <style media="screen and (min-width:480px)">
+      .moz-text-html .mj-column-per-100 { width:100% !important; max-width: 100%; }
+    </style>
+    
+    
+  
+    
+     
+    <style type="text/css">
+a { color: #1d98de; }
+    /* If the hero/logo image is blocked, the "Titan OS" alt text stays white on the red band */
+    .t-logo img, .t-logo { color: #ffffff; }
+    /* Footer nav links render as muted, non-underlined text (matches Figma) */
+    .footer-link a { color: #6b6b6b !important; text-decoration: none; }
+    .legal a { color: #686868; }
+    /* Mobile: shrink the OTP code so long codes never overflow the card */
+    @media only screen and (max-width:480px) {
+      .otp-code { font-size: 28px !important; letter-spacing: 6px !important; }
+    }
+    </style>
+    <!-- Opt out of forced dark-mode inversion where honored, so the OTP box
+       (#f4f5f6 bg / #111 text) stays readable. -->
+<meta name="color-scheme" content="light" />
+    <meta name="supported-color-schemes" content="light" />
+  </head>
+  <body style="word-spacing:normal;background-color:#f4f5f6;">
+    
+    
+      <div
+         aria-label="<%= t('account_mailer.send_delete.subject') %>" aria-roledescription="email" style="background-color:#f4f5f6;" role="article" lang="en" dir="auto"
+      >
+        
+      
+      <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="width:600px;" width="600" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    
+      
+      <div  style="margin:0px auto;max-width:600px;">
+        
+        <table
+           align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;"
+        >
+          <tbody>
+            <tr>
+              <td
+                 style="direction:ltr;font-size:0px;padding:24px 0px 40px 0px;text-align:center;"
+              >
+                <!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0"><![endif]-->
+                  
+      <!-- HEADER --><!--
+  Header band: hero photo as background + centered white TITAN OS logo.
+  - background-color #f7414b (Titan Red) is the fallback if the hero image is
+    blocked/unloaded, so the header still reads on-brand with the white logo.
+  - https://cdn.titanos.tv/emails/email-header.png / https://cdn.titanos.tv/emails/titan-logo.png are swapped at build time
+    (CDN url for production, local asset for the preview).
+-->
+          <!--[if mso | IE]><tr><td class="t-header-outlook" width="600px" ><table align="center" border="0" cellpadding="0" cellspacing="0" class="t-header-outlook" role="presentation" style="width:600px;" width="600" bgcolor="#f7414b" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><v:rect style="width:600px;" xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false"><v:fill origin="0, 0" position="0, 0" src="https://cdn.titanos.tv/emails/email-header.png" color="#f7414b" type="frame" size="1,1" aspect="atleast" /><v:textbox style="mso-fit-shape-to-text:true" inset="0,0,0,0"><![endif]-->
+          
+      <div  class="t-header" style="background:#f7414b url('https://cdn.titanos.tv/emails/email-header.png') center center / cover no-repeat;background-position:center center;background-repeat:no-repeat;background-size:cover;margin:0px auto;max-width:600px;border-radius:8px;overflow:hidden;">
+        <div  style="line-height:0;font-size:0;">
+        <table
+           align="center" background="https://cdn.titanos.tv/emails/email-header.png" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:#f7414b url('https://cdn.titanos.tv/emails/email-header.png') center center / cover no-repeat;background-position:center center;background-repeat:no-repeat;background-size:cover;width:100%;border-collapse:separate;"
+        >
+          <tbody>
+            <tr>
+              <td
+                 style="border-radius:8px;direction:ltr;font-size:0px;padding:0px;text-align:center;"
+              >
+                <!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0"><tr><td class="" style="vertical-align:top;width:600px;" ><![endif]-->
+            
+      <div
+         class="mj-column-per-100 mj-outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;"
+      >
+        
+      <table
+         border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align:top;" width="100%"
+      >
+        <tbody>
+          <!--     <mj-image
+      src="< https://cdn.titanos.tv/emails/titan-logo.png "
+      alt="Titan OS"
+      css-class="t-logo"
+      width="180px"
+      height="32px"
+      align="center"
+      padding="32px 0px" /> -->
+              <tr>
+                <td
+                   align="center" class="t-logo-text" style="font-size:0px;padding:40px 0px;word-break:break-word;"
+                >
+                  
+      <div
+         style="font-family:Arial, Helvetica, sans-serif;font-size:40px;font-weight:bold;line-height:1;text-align:center;color:#ffffff;"
+      ><span style="letter-spacing: 8px;">TITAN</span><span style="font-size: 18px; letter-spacing: 2px; vertical-align: top;">OS</span></div>
+    
+                </td>
+              </tr>
+            
+        </tbody>
+      </table>
+    
+      </div>
+    
+          <!--[if mso | IE]></td></tr></table><![endif]-->
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+      </div>
+    
+        <!--[if mso | IE]></v:textbox></v:rect></td></tr></table></td></tr><![endif]-->
+        <!-- gap -->
+          <!--[if mso | IE]><tr><td class="" width="600px" ><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="width:600px;" width="600" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    
+      
+      <div  style="margin:0px auto;max-width:600px;">
+        
+        <table
+           align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;"
+        >
+          <tbody>
+            <tr>
+              <td
+                 style="direction:ltr;font-size:0px;padding:0px;text-align:center;"
+              >
+                <!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0"><tr><td class="" style="vertical-align:top;width:600px;" ><![endif]-->
+            
+      <div
+         class="mj-column-per-100 mj-outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;"
+      >
+        
+      <table
+         border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align:top;" width="100%"
+      >
+        <tbody>
+          
+              <tr>
+                <td
+                   style="font-size:0px;word-break:break-word;"
+                >
+                  
+      <div
+         style="height:16px;line-height:16px;"
+      >&#8202;</div>
+    
+                </td>
+              </tr>
+            
+        </tbody>
+      </table>
+    
+      </div>
+    
+          <!--[if mso | IE]></td></tr></table><![endif]-->
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        
+      </div>
+    
+      
+      <!--[if mso | IE]></td></tr></table></td></tr><![endif]-->
+        <!-- BODY CARD -->
+          <!--[if mso | IE]><tr><td class="t-card-outlook" width="600px" ><table align="center" border="0" cellpadding="0" cellspacing="0" class="t-card-outlook" role="presentation" style="width:600px;" width="600" bgcolor="#ffffff" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    
+      
+      <div  class="t-card" style="background:#ffffff;background-color:#ffffff;margin:0px auto;max-width:600px;border-radius:8px;overflow:hidden;">
+        
+        <table
+           align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:#ffffff;background-color:#ffffff;width:100%;border-collapse:separate;"
+        >
+          <tbody>
+            <tr>
+              <td
+                 style="border-radius:8px;direction:ltr;font-size:0px;padding:32px;text-align:center;"
+              >
+                <!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0"><tr><td class="" style="vertical-align:top;width:536px;" ><![endif]-->
+            
+      <div
+         class="mj-column-per-100 mj-outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;"
+      >
+        
+      <table
+         border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align:top;" width="100%"
+      >
+        <tbody>
+          <!-- Greeting -->
+              <tr>
+                <td
+                   align="left" style="font-size:0px;padding:0px 0px 24px 0px;word-break:break-word;"
+                >
+                  
+      <div
+         style="font-family:Arial, Helvetica, sans-serif;font-size:16px;line-height:24px;text-align:left;color:#000000;"
+      ><%= t('account_mailer.shared.greeting', account_name: @account_name) %></div>
+    
+                </td>
+              </tr>
+            <!-- "We received a request to delete… enter the following code:" -->
+              <tr>
+                <td
+                   align="left" style="font-size:0px;padding:0px 0px 16px 0px;word-break:break-word;"
+                >
+                  
+      <div
+         style="font-family:Arial, Helvetica, sans-serif;font-size:16px;line-height:24px;text-align:left;color:#000000;"
+      ><%= t('.delete_request_received') %></div>
+    
+                </td>
+              </tr>
+            <!-- OTP code -->
+              <tr>
+                <td
+                   align="left" style="font-size:0px;padding:0px 0px 24px 0px;word-break:break-word;"
+                >
+                  
+      <div
+         style="font-family:Arial, Helvetica, sans-serif;font-size:16px;line-height:24px;text-align:left;color:#000000;"
+      ><div style="background:#f4f5f6;border-radius:8px;padding:18px 16px;text-align:center;">
+              <span class="otp-code" style="font-family:Arial,Helvetica,sans-serif;font-size:32px;line-height:40px;font-weight:bold;letter-spacing:8px;color:#111111;"><%= @code %></span>
+            </div></div>
+    
+                </td>
+              </tr>
+            <!-- Expiry -->
+              <tr>
+                <td
+                   align="left" style="font-size:0px;padding:0px 0px 24px 0px;word-break:break-word;"
+                >
+                  
+      <div
+         style="font-family:Arial, Helvetica, sans-serif;font-size:16px;line-height:24px;text-align:left;color:#000000;"
+      ><%= t('.code_expires', expiration_minutes: @expiration_minutes) %></div>
+    
+                </td>
+              </tr>
+            <!-- Divider -->
+              <tr>
+                <td
+                   align="center" style="font-size:0px;padding:0px 0px 24px 0px;word-break:break-word;"
+                >
+                  
+      <p
+         style="border-top:solid 1px #e6e7e9;font-size:1px;margin:0px auto;width:100%;"
+      >
+      </p>
+      
+      <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" style="border-top:solid 1px #e6e7e9;font-size:1px;margin:0px auto;width:536px;" role="presentation" width="536px" ><tr><td style="height:0;line-height:0;"> &nbsp;
+</td></tr></table><![endif]-->
+    
+    
+                </td>
+              </tr>
+            <!-- Important: permanent-deletion warning -->
+              <tr>
+                <td
+                   align="left" style="font-size:0px;padding:0px 0px 8px 0px;word-break:break-word;"
+                >
+                  
+      <div
+         style="font-family:Arial, Helvetica, sans-serif;font-size:16px;line-height:24px;text-align:left;color:#000000;"
+      ><strong><%= t('.important') %></strong><%= t('.delete_warning') %></div>
+    
+                </td>
+              </tr>
+            <!-- What the user will lose -->
+              <tr>
+                <td
+                   align="left" style="font-size:0px;padding:0px 0px 24px 0px;word-break:break-word;"
+                >
+                  
+      <div
+         style="font-family:Arial, Helvetica, sans-serif;font-size:16px;line-height:24px;text-align:left;color:#000000;"
+      ><ul style="margin:0;padding-left:24px;">
+              <li style="padding-bottom:4px;"><%= t('.delete_warning_li1') %></li>
+              <li style="padding-bottom:4px;"><%= t('.delete_warning_li2') %></li>
+              <li><%= t('.delete_warning_li3') %></li>
+            </ul></div>
+    
+                </td>
+              </tr>
+            <!-- "If you did not make this request…" (italic disclaimer) + support email -->
+              <tr>
+                <td
+                   align="left" style="font-size:0px;padding:0px 0px 24px 0px;word-break:break-word;"
+                >
+                  
+      <div
+         style="font-family:Arial, Helvetica, sans-serif;font-size:16px;line-height:24px;text-align:left;color:#000000;"
+      ><span style="font-style:italic;color:#686868;font-size:14px;line-height:20px;"><%= t('.you_didnt_request') %> <a href="mailto:<%= t('.customer_service_email') %>" style="color:#1d98de;"><%= t('.customer_service_email') %></a></span></div>
+    
+                </td>
+              </tr>
+            <!-- Signature -->
+              <tr>
+                <td
+                   align="left" style="font-size:0px;padding:0px;word-break:break-word;"
+                >
+                  
+      <div
+         style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;line-height:24px;text-align:left;color:#000000;"
+      ><%= t('account_mailer.shared.titan_os_signature') %></div>
+    
+                </td>
+              </tr>
+            
+        </tbody>
+      </table>
+    
+      </div>
+    
+          <!--[if mso | IE]></td></tr></table><![endif]-->
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        
+      </div>
+    
+      
+      <!--[if mso | IE]></td></tr></table></td></tr><![endif]-->
+        <!-- gap -->
+          <!--[if mso | IE]><tr><td class="" width="600px" ><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="width:600px;" width="600" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    
+      
+      <div  style="margin:0px auto;max-width:600px;">
+        
+        <table
+           align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;"
+        >
+          <tbody>
+            <tr>
+              <td
+                 style="direction:ltr;font-size:0px;padding:0px;text-align:center;"
+              >
+                <!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0"><tr><td class="" style="vertical-align:top;width:600px;" ><![endif]-->
+            
+      <div
+         class="mj-column-per-100 mj-outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;"
+      >
+        
+      <table
+         border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align:top;" width="100%"
+      >
+        <tbody>
+          
+              <tr>
+                <td
+                   style="font-size:0px;word-break:break-word;"
+                >
+                  
+      <div
+         style="height:40px;line-height:40px;"
+      >&#8202;</div>
+    
+                </td>
+              </tr>
+            
+        </tbody>
+      </table>
+    
+      </div>
+    
+          <!--[if mso | IE]></td></tr></table><![endif]-->
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        
+      </div>
+    
+      
+      <!--[if mso | IE]></td></tr></table></td></tr><![endif]-->
+        <!-- FOOTER --><!--
+  Shared footer: nav links + legal block. Identical across every email.
+  Text comes from i18n keys (account_mailer.shared.footer_*).
+  Nav link URLs are the brand URLs from the Product Definition footer spec.
+  https://my.titanos.tv/preferences (the "unsubscribe here" target) is swapped at build time.
+--><!-- Footer nav links -->
+          <!--[if mso | IE]><tr><td class="footer-link-outlook" width="600px" ><table align="center" border="0" cellpadding="0" cellspacing="0" class="footer-link-outlook" role="presentation" style="width:600px;" width="600" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    
+      
+      <div  class="footer-link" style="margin:0px auto;max-width:600px;">
+        
+        <table
+           align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;"
+        >
+          <tbody>
+            <tr>
+              <td
+                 style="direction:ltr;font-size:0px;padding:0px 32px;text-align:center;"
+              >
+                <!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0"><tr><td class="" style="vertical-align:top;width:536px;" ><![endif]-->
+            
+      <div
+         class="mj-column-per-100 mj-outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;"
+      >
+        
+      <table
+         border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align:top;" width="100%"
+      >
+        <tbody>
+          
+              <tr>
+                <td
+                   align="center" style="font-size:0px;padding:0px;word-break:break-word;"
+                >
+                  
+      <div
+         style="font-family:Arial, Helvetica, sans-serif;font-size:16px;line-height:24px;text-align:center;color:#6b6b6b;"
+      ><a href="https://www.titanos.tv/about" target="_blank"><%= t('account_mailer.shared.footer_about') %></a>
+      &nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="https://www.titanos.tv/newsroom" target="_blank"><%= t('account_mailer.shared.footer_news') %></a>
+      &nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="https://www.linkedin.com/company/titanos" target="_blank"><%= t('account_mailer.shared.footer_linkedin') %></a></div>
+    
+                </td>
+              </tr>
+            
+        </tbody>
+      </table>
+    
+      </div>
+    
+          <!--[if mso | IE]></td></tr></table><![endif]-->
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        
+      </div>
+    
+      
+      <!--[if mso | IE]></td></tr></table></td></tr><![endif]-->
+        <!-- gap -->
+          <!--[if mso | IE]><tr><td class="" width="600px" ><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="width:600px;" width="600" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    
+      
+      <div  style="margin:0px auto;max-width:600px;">
+        
+        <table
+           align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;"
+        >
+          <tbody>
+            <tr>
+              <td
+                 style="direction:ltr;font-size:0px;padding:0px;text-align:center;"
+              >
+                <!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0"><tr><td class="" style="vertical-align:top;width:600px;" ><![endif]-->
+            
+      <div
+         class="mj-column-per-100 mj-outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;"
+      >
+        
+      <table
+         border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align:top;" width="100%"
+      >
+        <tbody>
+          
+              <tr>
+                <td
+                   style="font-size:0px;word-break:break-word;"
+                >
+                  
+      <div
+         style="height:16px;line-height:16px;"
+      >&#8202;</div>
+    
+                </td>
+              </tr>
+            
+        </tbody>
+      </table>
+    
+      </div>
+    
+          <!--[if mso | IE]></td></tr></table><![endif]-->
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        
+      </div>
+    
+      
+      <!--[if mso | IE]></td></tr></table></td></tr><![endif]-->
+        <!-- Legal -->
+          <!--[if mso | IE]><tr><td class="legal-outlook" width="600px" ><table align="center" border="0" cellpadding="0" cellspacing="0" class="legal-outlook" role="presentation" style="width:600px;" width="600" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    
+      
+      <div  class="legal" style="margin:0px auto;max-width:600px;">
+        
+        <table
+           align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;"
+        >
+          <tbody>
+            <tr>
+              <td
+                 style="direction:ltr;font-size:0px;padding:0px 32px;text-align:center;"
+              >
+                <!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0"><tr><td class="" style="vertical-align:top;width:536px;" ><![endif]-->
+            
+      <div
+         class="mj-column-per-100 mj-outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;"
+      >
+        
+      <table
+         border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align:top;" width="100%"
+      >
+        <tbody>
+          
+              <tr>
+                <td
+                   align="center" style="font-size:0px;padding:0px;word-break:break-word;"
+                >
+                  
+      <div
+         style="font-family:Arial, Helvetica, sans-serif;font-size:14px;line-height:20px;text-align:center;color:#686868;"
+      ><%= t('account_mailer.shared.footer_copyright') %><br /><%= t('account_mailer.shared.footer_address') %></div>
+    
+                </td>
+              </tr>
+            
+        </tbody>
+      </table>
+    
+      </div>
+    
+          <!--[if mso | IE]></td></tr></table><![endif]-->
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        
+      </div>
+    
+      
+      <!--[if mso | IE]></td></tr></table></td></tr></table><![endif]-->
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        
+      </div>
+    
+      
+      <!--[if mso | IE]></td></tr></table><![endif]-->
+    
+    
+      </div>
+    
+  </body>
+</html>
+  

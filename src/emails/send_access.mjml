@@ -1,0 +1,64 @@
+<!--
+  Email #1 — Email Verification OTP  (Rails mailer: AccountMailer#send_access)
+  Subject (set by the mailer, not here): t('account_mailer.send_access.subject')
+
+  This file is the design. The unique copy lives in {{tokens}} which build.js
+  swaps for Rails i18n calls (dist/send_access.html.erb) or sample text
+  (dist/preview/send_access.html). To add the other 6 emails, copy this file,
+  keep the header/footer includes, and change only the card content + tokens.
+-->
+<mjml lang="en">
+  <mj-include path="../partials/_head.mjml" />
+
+  <mj-body background-color="#f4f5f6" width="600px">
+    <mj-wrapper padding="24px 0px 40px 0px">
+
+      <!-- HEADER -->
+      <mj-include path="../partials/_header.mjml" />
+
+      <!-- gap -->
+      <mj-section padding="0px"><mj-column><mj-spacer height="16px" /></mj-column></mj-section>
+
+      <!-- BODY CARD -->
+      <mj-section background-color="#ffffff" border-radius="8px" padding="32px" css-class="t-card">
+        <mj-column>
+
+          <!-- Greeting -->
+          <mj-text padding="0px 0px 24px 0px">{{greeting}}</mj-text>
+
+          <!-- "Your verification code is:" -->
+          <mj-text padding="0px 0px 16px 0px">{{verification_label}}</mj-text>
+
+          <!-- OTP code -->
+          <mj-text padding="0px 0px 24px 0px">
+            <div style="background:#f4f5f6;border-radius:8px;padding:18px 16px;text-align:center;">
+              <span class="otp-code" style="font-family:Arial,Helvetica,sans-serif;font-size:32px;line-height:40px;font-weight:bold;letter-spacing:8px;color:#111111;">{{otp_code}}</span>
+            </div>
+          </mj-text>
+
+          <!-- Expiry + ignore notice -->
+          <mj-text padding="0px 0px 24px 0px">{{code_expires}}</mj-text>
+
+          <!-- Divider -->
+          <mj-divider border-width="1px" border-color="#e6e7e9" padding="0px 0px 24px 0px" />
+
+          <!-- Security disclaimer (italic, per Product Definition) -->
+          <mj-text padding="0px 0px 24px 0px">
+            <span style="font-style:italic;color:#686868;font-size:14px;line-height:20px;">{{never_share}}</span>
+          </mj-text>
+
+          <!-- Signature -->
+          <mj-text font-weight="bold" padding="0px">{{signature}}</mj-text>
+
+        </mj-column>
+      </mj-section>
+
+      <!-- gap -->
+      <mj-section padding="0px"><mj-column><mj-spacer height="40px" /></mj-column></mj-section>
+
+      <!-- FOOTER -->
+      <mj-include path="../partials/_footer.mjml" />
+
+    </mj-wrapper>
+  </mj-body>
+</mjml>

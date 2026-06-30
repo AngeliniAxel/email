@@ -1,0 +1,34 @@
+<!--
+  Shared <head> for every Titan OS transactional email.
+  Design tokens come straight from Figma (node 548:13, "Final version").
+  Fonts are Arial (email-safe, no web font needed).
+-->
+<mj-head>
+  <mj-title>{{EMAIL_TITLE}}</mj-title>
+
+  <!-- Opt out of forced dark-mode inversion where honored, so the OTP box
+       (#f4f5f6 bg / #111 text) stays readable. -->
+  <mj-raw>
+    <meta name="color-scheme" content="light" />
+    <meta name="supported-color-schemes" content="light" />
+  </mj-raw>
+
+  <mj-attributes>
+    <mj-all font-family="Arial, Helvetica, sans-serif" />
+    <mj-text font-size="16px" line-height="24px" color="#000000" font-family="Arial, Helvetica, sans-serif" padding="0px" />
+    <mj-section padding="0px" />
+  </mj-attributes>
+
+  <mj-style>
+    a { color: #1d98de; }
+    /* If the hero/logo image is blocked, the "Titan OS" alt text stays white on the red band */
+    .t-logo img, .t-logo { color: #ffffff; }
+    /* Footer nav links render as muted, non-underlined text (matches Figma) */
+    .footer-link a { color: #6b6b6b !important; text-decoration: none; }
+    .legal a { color: #686868; }
+    /* Mobile: shrink the OTP code so long codes never overflow the card */
+    @media only screen and (max-width:480px) {
+      .otp-code { font-size: 28px !important; letter-spacing: 6px !important; }
+    }
+  </mj-style>
+</mj-head>

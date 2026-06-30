@@ -1,0 +1,32 @@
+# Titan OS — Account mailer locale keys.
+# This file mirrors the keys the Rails mailer references via t('.key').
+# Source of truth: PD Email Communications - Titan Account (Confluence).
+en:
+  account_mailer:
+    shared:
+      greeting: "Hi %{account_name},"
+      titan_os_signature: "The Titan OS Team"
+      # Footer (shared across every email)
+      footer_about: "About Us"
+      footer_news: "Latest news"
+      footer_linkedin: "LinkedIn"
+      footer_unsubscribe: "If you no longer wish to receive this type of emails, please update your preferences or unsubscribe"
+      footer_unsubscribe_link: "here"
+      footer_copyright: "Copyright 2026 TitanOS SSL. All rights reserved."
+      footer_address: "Plaza Catalunya 9 — 08026 — Barcelona (Spain)"
+    send_access:
+      subject: "Your Titan OS Account verification code"
+      verification_code: "Your verification code is:"
+      code_expires: "This code expires in %{expiration_minutes} minutes. If you did not request this code, you can safely ignore this email."
+      never_share_code: "For security, never share this code with anyone. Titan will never ask you for your code via phone or chat."
+    send_delete:
+      subject: "Confirm your Titan OS Account deletion"
+      delete_request_received: "We received a request to delete your Titan OS Account. To confirm, enter the following code:"
+      code_expires: "This code expires in %{expiration_minutes} minutes."
+      important: "Important"
+      delete_warning: ": Deleting your account is permanent and cannot be undone. You will lose:"
+      delete_warning_li1: "All linked devices"
+      delete_warning_li2: "Your favorite apps, channels, and watchlist"
+      delete_warning_li3: "All account preferences and profile data"
+      you_didnt_request: "If you did not make this request, do not enter the code and contact support at"
+      customer_service_email: "customer.service@titanos.tv"

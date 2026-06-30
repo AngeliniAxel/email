@@ -1,0 +1,75 @@
+<!--
+  Email #3 — Account Deletion OTP  (Rails mailer: AccountMailer#send_delete)
+  Subject (set by the mailer): t('account_mailer.send_delete.subject')
+
+  Same shared header + footer as the OTP email. Only the card content differs.
+  Copy comes from {{tokens}} -> build.js swaps to t('account_mailer.send_delete.*')
+  (and the shared greeting/signature) or to sample text for the preview.
+-->
+<mjml lang="en">
+  <mj-include path="../partials/_head.mjml" />
+
+  <mj-body background-color="#f4f5f6" width="600px">
+    <mj-wrapper padding="24px 0px 40px 0px">
+
+      <!-- HEADER -->
+      <mj-include path="../partials/_header.mjml" />
+
+      <!-- gap -->
+      <mj-section padding="0px"><mj-column><mj-spacer height="16px" /></mj-column></mj-section>
+
+      <!-- BODY CARD -->
+      <mj-section background-color="#ffffff" border-radius="8px" padding="32px" css-class="t-card">
+        <mj-column>
+
+          <!-- Greeting -->
+          <mj-text padding="0px 0px 24px 0px">{{greeting}}</mj-text>
+
+          <!-- "We received a request to delete… enter the following code:" -->
+          <mj-text padding="0px 0px 16px 0px">{{delete_intro}}</mj-text>
+
+          <!-- OTP code -->
+          <mj-text padding="0px 0px 24px 0px">
+            <div style="background:#f4f5f6;border-radius:8px;padding:18px 16px;text-align:center;">
+              <span class="otp-code" style="font-family:Arial,Helvetica,sans-serif;font-size:32px;line-height:40px;font-weight:bold;letter-spacing:8px;color:#111111;">{{otp_code}}</span>
+            </div>
+          </mj-text>
+
+          <!-- Expiry -->
+          <mj-text padding="0px 0px 24px 0px">{{code_expires}}</mj-text>
+
+          <!-- Divider -->
+          <mj-divider border-width="1px" border-color="#e6e7e9" padding="0px 0px 24px 0px" />
+
+          <!-- Important: permanent-deletion warning -->
+          <mj-text padding="0px 0px 8px 0px"><strong>{{important}}</strong>{{delete_warning}}</mj-text>
+
+          <!-- What the user will lose -->
+          <mj-text padding="0px 0px 24px 0px">
+            <ul style="margin:0;padding-left:24px;">
+              <li style="padding-bottom:4px;">{{warn_li1}}</li>
+              <li style="padding-bottom:4px;">{{warn_li2}}</li>
+              <li>{{warn_li3}}</li>
+            </ul>
+          </mj-text>
+
+          <!-- "If you did not make this request…" (italic disclaimer) + support email -->
+          <mj-text padding="0px 0px 24px 0px">
+            <span style="font-style:italic;color:#686868;font-size:14px;line-height:20px;">{{you_didnt_request}} <a href="mailto:{{customer_service_email}}" style="color:#1d98de;">{{customer_service_email}}</a></span>
+          </mj-text>
+
+          <!-- Signature -->
+          <mj-text font-weight="bold" padding="0px">{{signature}}</mj-text>
+
+        </mj-column>
+      </mj-section>
+
+      <!-- gap -->
+      <mj-section padding="0px"><mj-column><mj-spacer height="40px" /></mj-column></mj-section>
+
+      <!-- FOOTER -->
+      <mj-include path="../partials/_footer.mjml" />
+
+    </mj-wrapper>
+  </mj-body>
+</mjml>

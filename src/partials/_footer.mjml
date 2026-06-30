@@ -1,0 +1,30 @@
+<!--
+  Shared footer: nav links + legal block. Identical across every email.
+  Text comes from i18n keys (account_mailer.shared.footer_*).
+  Nav link URLs are the brand URLs from the Product Definition footer spec.
+  {{PREFERENCES_URL}} (the "unsubscribe here" target) is swapped at build time.
+-->
+<!-- Footer nav links -->
+<mj-section padding="0px 32px" css-class="footer-link">
+  <mj-column>
+    <mj-text align="center" color="#6b6b6b" font-size="16px" line-height="24px">
+      <a href="https://www.titanos.tv/about" target="_blank">{{footer_about}}</a>
+      &nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="https://www.titanos.tv/newsroom" target="_blank">{{footer_news}}</a>
+      &nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="https://www.linkedin.com/company/titanos" target="_blank">{{footer_linkedin}}</a>
+    </mj-text>
+  </mj-column>
+</mj-section>
+
+<!-- gap -->
+<mj-section padding="0px"><mj-column><mj-spacer height="16px" /></mj-column></mj-section>
+
+<!-- Legal -->
+<mj-section padding="0px 32px" css-class="legal">
+  <mj-column>
+    <mj-text align="center" color="#686868" font-size="14px" line-height="20px" padding="0px">
+      {{footer_copyright}}<br />{{footer_address}}
+    </mj-text>
+  </mj-column>
+</mj-section>
